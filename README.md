@@ -1,18 +1,33 @@
 # QuestFinder Lite
 
-This project is the lite version of QuestFinder
+This project is the lite version of QuestFinder a platform for short-term job matching 
 
 ## Requirements
 
-Flask Framework
- - python -m pip install flask
+- Python 3.14
+- Git (on Windows, use Git Bash)
 
 ## Setup
-1. Create the project folder ex.questfinder
-2. Setup Virtual Environment
-    - python -m venv .venv
-3. Activate the venv
-    - source .venv/Scripts/activate
-4. Install Flask 
-    - python -m pip install flask
-    - python -m pip freeze > requirements.txt 
+1. Clone the repository
+
+    ```bash
+    git clone https://github.com/cayboencarl/QuestFinder_Lite.git
+    cd QuestFinder_Lite
+    ```
+
+2. Create a Virtual Environment:
+
+    ```bash
+    python -m venv .venv
+    ```
+
+3. Activate it (Git Bash on Windows):
+
+   ```bash
+   source .venv/Scripts/activate
+   ```
+4. Install the pinned packages:
+
+   ```bash
+   python -m pip install -r requirements.txt
+   ```
