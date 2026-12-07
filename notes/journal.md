@@ -6,7 +6,7 @@
    - `python -m venv .venv`: creates a private copy of Python for this project, in a hidden `.venv` folder.
    - `source .venv/Scripts/activate`: makes `python` mean this project's Python. The prompt should start with `(.venv)`.
    - `python -m pip install flask`: uses `python -m pip`, not plain `pip`, so pip installs into the Python you just activated.
-   - `pip freeze > requirements.txt` : saves the exact packages and versions installed, so anyone can rebuild the same environment later.
+   - `pip freeze > requirements.txt` : saves the exact packages and versions installed, so anyone can rebuild the same environment later or so it works with other's terminal. 
 
 4. git commands 
     - `git status` : checks the status of your repo and the changes made
