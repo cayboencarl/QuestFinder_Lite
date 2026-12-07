@@ -14,4 +14,5 @@ Flask Framework
 3. Activate the venv
     - source .venv/Scripts/activate
 4. Install Flask 
+    - python -m pip install flask
     - python -m pip freeze > requirements.txt 
